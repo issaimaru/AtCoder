@@ -1,0 +1,1 @@
+{"name":"Local: A","url":"/home/takeu/github/AtCoder/src/ABC447/A.cpp","tests":[{"id":1772279348099,"input":"CBACBB\n","output":"0"},{"id":1772246987212,"input":"AAAWAZAAAABAAAU\nAWAAZABAAAAAUA\n","output":"9\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/takeu/github/AtCoder/src/ABC447/A.cpp","group":"local","local":true}
